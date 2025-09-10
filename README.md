@@ -227,7 +227,19 @@ JAR with dependencies: `target/sharepoint-list-jdbc-driver-1.0.1-jar-with-depend
 
 ## 📄 License
 
-Apache License 2.0 - see [LICENSE](LICENSE) for details.
+This project is available under a **dual licensing** model:
+
+### Open Source License
+- **GNU Affero General Public License v3.0 (AGPL-3.0)**
+- For open source projects and non-commercial use
+- Full source code must be made available under AGPL-3.0 terms
+
+### Commercial License
+- Available for proprietary/commercial applications
+- No obligation to open source your code
+- **Contact**: ken@kenstott.com for licensing details
+
+See [LICENSE](LICENSE) for complete details.
 
 ## 🆘 Support
 
