@@ -12,7 +12,7 @@
 
     <groupId>com.kenstott.components</groupId>
     <artifactId>sharepoint-list-jdbc-driver</artifactId>
-    <version>1.0.2</version>
+    <version>1.0.5</version>
     <packaging>jar</packaging>
 
     <name>SharePoint List JDBC Driver</name>
@@ -21,9 +21,14 @@
 
     <licenses>
         <license>
-            <name>Apache License, Version 2.0</name>
-            <url>http://www.apache.org/licenses/LICENSE-2.0.txt</url>
+            <name>GNU Affero General Public License v3.0</name>
+            <url>https://www.gnu.org/licenses/agpl-3.0.txt</url>
             <distribution>repo</distribution>
+        </license>
+        <license>
+            <name>Commercial License</name>
+            <url>mailto:ken@kenstott.com</url>
+            <distribution>manual</distribution>
         </license>
     </licenses>
 
