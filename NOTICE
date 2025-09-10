@@ -1,56 +1,34 @@
-SharePoint List JDBC Driver
+Sharepoint List JDBC Driver
 Copyright 2024 Ken Stott
 
-This product includes software developed by Ken Stott (https://github.com/kenstott).
+Dual Licensed under:
+- GNU Affero General Public License v3.0 (AGPL-3.0) for open source use
+- Commercial license available for proprietary use (contact: ken@kenstott.com)
 
-=========================================================================
-Third-Party Dependencies and Attributions
-=========================================================================
+This product includes software developed by Ken Stott Components.
 
-This product includes the following third-party components:
+This software contains the following third-party dependencies:
 
 Apache Calcite
 Copyright 2012-2024 The Apache Software Foundation
 Licensed under the Apache License, Version 2.0
-https://calcite.apache.org/
 
 Apache Calcite Avatica
-Copyright 2012-2024 The Apache Software Foundation
+Copyright 2012-2024 The Apache Software Foundation  
 Licensed under the Apache License, Version 2.0
-https://calcite.apache.org/avatica/
+
+Jackson JSON processor
+Copyright 2007- Tatu Saloranta, tatu.saloranta@iki.fi
+Licensed under the Apache License, Version 2.0
 
 Google Guava
-Copyright 2010-2024 Google Inc.
+Copyright (C) 2007 The Guava Authors
 Licensed under the Apache License, Version 2.0
-https://github.com/google/guava
-
-Jackson JSON Processor
-Copyright 2007-2024 FasterXML, LLC
-Licensed under the Apache License, Version 2.0
-https://github.com/FasterXML/jackson
 
 SLF4J API Module
-Copyright 2004-2024 QOS.ch
+Copyright (c) 2004-2017 QOS.ch
 Licensed under the MIT License
-http://www.slf4j.org/
 
-=========================================================================
-
-For the Apache Calcite components:
-This product includes software developed at
-The Apache Software Foundation (http://www.apache.org/).
-
-The Apache Calcite project contains subcomponents with separate
-copyright notices and license terms. Your use of the source code
-for these subcomponents is subject to the terms and conditions
-defined by their respective licenses.
-
-=========================================================================
-
-NOTICE FOR APACHE LICENSE 2.0 DEPENDENCIES:
-
-All Apache License 2.0 licensed dependencies retain their original
-copyright notices and are distributed under the terms of the Apache
-License, Version 2.0, which can be found in the LICENSE file.
-
-=========================================================================
+Logback
+Copyright (C) 1999-2015, QOS.ch
+Licensed under the GN2U Lesser General Public License, version 2.1
